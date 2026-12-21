@@ -33,3 +33,12 @@ exclude_patterns = ["_build", "Thumbs.db", ".DS_Store"]
 
 html_theme = "pydata_sphinx_theme"
 html_static_path = ["_static"]
+html_css_files = ["css/custom.css"]
+
+html_theme_options = {
+    "logo": {
+        "image_light": "_static/logos/Simple-Track_logo_long_light.svg",
+        "image_dark": "_static/logos/Simple-Track_logo_long_dark.svg",
+        "alt_text": "Simple-Track",
+    },
+}
