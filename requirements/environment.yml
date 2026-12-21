@@ -3,7 +3,9 @@ channels:
   - conda-forge
 dependencies:
   - matplotlib
+  - myst-parser
   - numpy >= 2.3.4
+  - pydata-sphinx-theme
   - pytest >= 9.0
   - pytest-cov
   - pytest-xdist
@@ -13,3 +15,5 @@ dependencies:
   - ruff
   - sphinx 
   # - opencv # Optional dependency for optical flow scheme
+  - pip:
+    - sphinx-autodoc2
